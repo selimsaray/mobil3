@@ -1,0 +1,10 @@
+-- Workflow kontrolü
+SELECT ID, USER_ID, NAME 
+FROM WORKFLOWS 
+WHERE USER_ID = (SELECT ID FROM USERS WHERE EMAIL = 'pdilber93@gmail.com');
+
+-- User ID
+SELECT ID, EMAIL, NAME FROM USERS WHERE EMAIL = 'pdilber93@gmail.com';
+
+-- Tüm workflow'lar
+SELECT ID, USER_ID, NAME FROM WORKFLOWS;

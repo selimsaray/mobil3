@@ -1,0 +1,87 @@
+<analysis>
+The trajectory outlines an AI engineer's progress on an AI-driven expense management application, tackling features and critical fixes. Initial tasks involved refining LLM integration (OpenAI GPT-4o, Ollama fallback) for OCR accuracy (VAT, item detection, total matching with retry logic), implementing asynchronous expense uploads with immediate UI feedback, and enhancing the Reports tab with interactive charts. Branding elements (Emergent, PowerMind) were removed. A major ongoing effort was to ensure correct subdirectory deployment () and fix a complex Microsoft OAuth 2.0 authentication flow, which involved correcting  in frontend (, ) and backend (), adjusting CORS origins, and fine-tuning session cookie handling in . A persistent challenge was the environment discrepancy between the AI's  workspace and the user's  production environment, requiring extensive guidance on user-side Nginx and  configurations. Debugging was complicated by external libraries (, ) interfering with logs. Workflow designer styling and auto-loading were also addressed, with manual loading resolved by fixing React Flow . The current state revolves around resolving the persistent Microsoft OAuth 401 Unauthorized errors by aligning user's provided configs.
+</analysis>
+
+<product_requirements>
+The application is an AI-driven, mobile-first expense management system. It leverages OpenAI GPT-4o (previously GPT-5) and Ollama for OCR to categorize and summarize expenses, storing data in an Oracle DB. Key features include a mobile-centric UI, detailed expense viewing with image lightbox, editable expense items (unless ), and Microsoft OAuth 2.0 authentication supporting multi-file uploads. It is designed for iOS hybrid deployment via Capacitor, integrating native camera/gallery. LLM-driven automatic detection of Receipt Type and ETTN is implemented.
+Recent explicit user requests guided the development:
+1.  **Interactive Reports tab**: Implement interactive bar charts showing category-based, monthly stacked distributions, with year filters and click-to-filter details. (Specifically, setting All Months as default and fixing a stuck Kategori Bazlı Masraf Dağılımı graph).
+2.  **Asynchronous Invoice Uploads**: AI processing should run in the background, allowing the frontend upload popup to close immediately, displaying a processing indicator and a placeholder expense.
+3.  **Branding Removal**: Eliminate all Made with Emergent and PowerMind branding (later extended to replace Emergent with Pdtech).
+4.  **Subdirectory Deployment**: Ensure the application functions correctly when deployed under a subpath like .
+5.  **LLM Accuracy**: Improve OCR accuracy for VAT rates, item detection, prevent LLM from copying placeholder names, and implement retry logic for total mismatches.
+6.  **Expense Deletion**: Allow deletion of expenses not yet transferred to SAP.
+7.  **Workflow Auto-load/Styling**: Automatically load a default workflow upon page entry and improve the visual design of the  component.
+</product_requirements>
+
+<key_technical_concepts>
+-   **Full-stack**: React (Frontend), FastAPI (Python Backend).
+-   **Database**: Oracle DB () in thick mode, with a mock_db for development.
+-   **LLM Integration**: OpenAI GPT-4o (primary), Ollama (llama3.1:latest) as fallback for OCR.
+-   **Authentication**: Microsoft OAuth 2.0 () with redirect flow.
+-   **UI/UX**: Tailwind CSS, React Flow for workflow design, custom SVG bar charts.
+-   **Deployment**: Kubernetes container environment, Nginx reverse proxy for subdirectory routing.
+-   **Mobile**: Capacitor for iOS.
+</key_technical_concepts>
+
+<code_architecture>
+
+
+-   ****:
+    -   **Importance**: Handles all backend API logic, database interactions, LLM calls, and authentication.
+    -   **Changes**: Oracle thick mode setup,  for async processing, LLM retry logic,  fix, . Crucially,  endpoint exists. Session cookie handling (, ) was adjusted multiple times. Debug logs were added to . Contains  definition and / functions which interact with .
+-   ****:
+    -   **Importance**: Stores backend environment variables, including database credentials, LLM keys, and Microsoft OAuth configurations.
+    -   **Changes**: , , , ,  were updated for subdirectory deployment and correct domains. , ,  were also configured. Repeatedly corrected due to user's environment mismatch.
+-   ****:
+    -   **Importance**: React's main component for routing, global state, and authentication logic.
+    -   **Changes**: Updated  with . Fixed API URL construction () to correctly prefix backend calls. Microsoft OAuth callback logic () adjusted for  and redirect paths, with debug logs added.
+-   ****:
+    -   **Importance**: Microsoft MSAL authentication client configuration.
+    -   **Changes**:  was adjusted multiple times to match the subdirectory deployment () and the actual domain (replacing  with , and later re-aligning with user's specific domain for Azure).
+-   ****:
+    -   **Importance**: Main user dashboard.
+    -   **Changes**: PowerMind branding removed. Integrated new Raporlar (Reports) tab.
+-   ****:
+    -   **Importance**: Displays and manages expenses.
+    -   **Changes**: Implemented immediate UI updates for async uploads (processing indicator, placeholder).
+-   ****:
+    -   **Importance**: Displays expense reports and visualizations.
+    -   **Changes**: Initial implementation with custom SVG stacked bar charts. Removed the Aylık Masraf Trendi and Kategori Bazlı Masraf Dağılımı graphs as requested. Set All Months as the default filter.
+-   ****:
+    -   **Importance**: Component for designing and managing workflows using React Flow.
+    -   **Changes**: Significant styling enhancements (card, buttons, dialogs, canvas height). Auto-load logic for default workflow was implemented and debugged ( dependencies,  condition). Crucially,  was removed to allow React Flow to render default node types, and  was added.
+-   ****:
+    -   **Importance**: Main HTML file of the frontend.
+    -   **Changes**: Removed Made with Emergent badge, changed title to Pdtech. Removed  and  analytics scripts to resolve console log interference.
+-   ****:
+    -   **Importance**: Frontend environment variables.
+    -   **Changes**: , , , ,  were updated for subdirectory deployment and correct domain. Multiple corrections were made to align with the user's specific production environment and Nginx setup.
+-   ****:
+    -   **Importance**: Frontend package dependencies and project configuration.
+    -   **Changes**: Added  field for subdirectory routing.
+-   ****:
+    -   **Importance**: Stores mock data for the application, including default workflows, when  is enabled.
+    -   **Changes**: Verified to contain valid workflow nodes and edges.
+</code_architecture>
+
+<pending_tasks>
+-   **Implement Workflow Auto-load on Page Entry**: Although the manual selection works, the automatic loading of the default workflow when the  page opens is not fully functional and requires further debugging related to React Flow initialization.
+-   **Resolve Microsoft OAuth 401 Unauthorized Error**: The core authentication issue persists where users are redirected after successful Microsoft login but no session token is established, leading to repeated 401 Unauthorized errors on subsequent API calls. This is due to environment mismatches (Nginx, CORS, .env files) between the AI's development environment and the user's production environment.
+</pending_tasks>
+
+<current_work>
+Immediately before this summary request, the previous AI engineer was deeply involved in debugging the persistent Microsoft OAuth 2.0 401 Unauthorized error. This issue arose because, despite successful authentication with Microsoft, the application failed to establish a valid session token, causing all subsequent authenticated API calls (like ) to return a 401.
+
+The debugging process revealed a complex interplay of issues:
+1.  **Environment Mismatch**: The AI was working in the  directory, while the user was operating in a custom production environment () with their own Nginx configuration. This led to conflicting  variables and Nginx rules.
+2.  **Incorrect Configuration Values**: The user's shared  files and  (Nginx) contained outdated or incorrect , , and  values, and Nginx rules for  and  were misconfigured, causing routes like  to return 404 (Not Found) or  to fail.
+3.  **Debugging Interference**:  and  analytics scripts in  were interfering with browser console logs, hindering effective debugging. These were removed, but their persistent appearance suggested browser caching or rebuild issues on the user's side.
+4.  **Backend Session Handling**: While  endpoint exists in  and attempts to set cookies, the  was consistently reported as  in backend logs.
+
+The AI engineer's last action was to analyze the user-provided  files (backend and frontend) and Nginx configuration () to identify and suggest the necessary corrections to align the application with the user's specific environment. The goal is to ensure  calls correctly include  prefix, CORS policies allow communication, and session cookies are properly set and recognized after Microsoft authentication.
+</current_work>
+
+<optional_next_step>
+Analyze the user-provided  files and Nginx config () to provide specific, consolidated instructions for fixing the Microsoft OAuth 401 Unauthorized issue in their production environment.
+</optional_next_step>

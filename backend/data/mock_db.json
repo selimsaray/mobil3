@@ -1,0 +1,1156 @@
+{
+  "users": {
+    "demo-user-id": {
+      "id": "demo-user-id",
+      "email": "demo@example.com",
+      "name": "Demo User",
+      "picture": null,
+      "created_at": "2025-11-07T07:48:02.668530+00:00"
+    },
+    "25315af7-ace3-4251-8924-9e63885d2f75": {
+      "id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "email": "testuser@example.com",
+      "name": "Test User",
+      "picture": null,
+      "created_at": "2025-11-04T13:17:15.870124+00:00"
+    },
+    "f669092a-c9e1-4ebb-9184-6faada7c847d": {
+      "id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "email": "placeholder.test@example.com",
+      "name": "Placeholder Test User",
+      "picture": null,
+      "created_at": "2025-11-04T13:37:11.792615+00:00"
+    }
+  },
+  "sessions": {
+    "a290deeb-3a31-4fce-b9a2-f9cd9a63bc8a": {
+      "id": "bc9b25e4-4143-433f-bb74-2e8e451f7e33",
+      "user_id": "demo-user-id",
+      "session_token": "a290deeb-3a31-4fce-b9a2-f9cd9a63bc8a",
+      "expires_at": "2025-10-17T07:20:01.532449+00:00",
+      "created_at": "2025-10-10T07:20:01.532457+00:00"
+    },
+    "34fd1647-eb5c-4b65-a047-a83219e827d5": {
+      "id": "40265dc4-f9dc-42fb-9d2c-ac1df1cb286a",
+      "user_id": "demo-user-id",
+      "session_token": "34fd1647-eb5c-4b65-a047-a83219e827d5",
+      "expires_at": "2025-10-17T07:20:22.551466+00:00",
+      "created_at": "2025-10-10T07:20:22.551475+00:00"
+    },
+    "ec05caec-f6ad-423e-9848-3ac9973fa4f7": {
+      "id": "0148dd22-846e-4c74-a2d8-492cc8e05869",
+      "user_id": "demo-user-id",
+      "session_token": "ec05caec-f6ad-423e-9848-3ac9973fa4f7",
+      "expires_at": "2025-10-17T07:34:14.059413+00:00",
+      "created_at": "2025-10-10T07:34:14.059421+00:00"
+    },
+    "792ca5ea-b4dd-464a-a70a-84221ffe9c4e": {
+      "id": "311bc592-03a6-4d7b-a444-c698b082117e",
+      "user_id": "demo-user-id",
+      "session_token": "792ca5ea-b4dd-464a-a70a-84221ffe9c4e",
+      "expires_at": "2025-10-17T07:35:40.053581+00:00",
+      "created_at": "2025-10-10T07:35:40.053590+00:00"
+    },
+    "8fb14e14-e54c-476d-bb6b-77a3ef300b25": {
+      "id": "ec7c87a4-5d66-47e7-8bff-b2eb6fc479f2",
+      "user_id": "demo-user-id",
+      "session_token": "8fb14e14-e54c-476d-bb6b-77a3ef300b25",
+      "expires_at": "2025-10-17T13:50:24.330808+00:00",
+      "created_at": "2025-10-10T13:50:24.330814+00:00"
+    },
+    "ea31f02e-dc10-4f59-b4a0-b744b7dff262": {
+      "id": "0996ce53-69f8-41c1-83ce-cbad097c3430",
+      "user_id": "demo-user-id",
+      "session_token": "ea31f02e-dc10-4f59-b4a0-b744b7dff262",
+      "expires_at": "2025-10-17T13:51:24.317458+00:00",
+      "created_at": "2025-10-10T13:51:24.317465+00:00"
+    },
+    "63caf8b1-5a74-48ed-9940-8c3502bc9089": {
+      "id": "1deb201f-00c1-41dc-b818-460b72ee7647",
+      "user_id": "demo-user-id",
+      "session_token": "63caf8b1-5a74-48ed-9940-8c3502bc9089",
+      "expires_at": "2025-10-17T14:20:21.672374+00:00",
+      "created_at": "2025-10-10T14:20:21.672381+00:00"
+    },
+    "c50b1f70-b6d2-4311-9444-7a8fe581bcef": {
+      "id": "7745f390-f163-40dd-99a2-24405ac46bcf",
+      "user_id": "demo-user-id",
+      "session_token": "c50b1f70-b6d2-4311-9444-7a8fe581bcef",
+      "expires_at": "2025-10-17T14:20:46.168072+00:00",
+      "created_at": "2025-10-10T14:20:46.168079+00:00"
+    },
+    "60e876af-8c07-4694-830d-4a376bfd5f26": {
+      "id": "8152f3a8-b94c-4ed2-9516-130ea210f12c",
+      "user_id": "demo-user-id",
+      "session_token": "60e876af-8c07-4694-830d-4a376bfd5f26",
+      "expires_at": "2025-10-17T14:23:40.946731+00:00",
+      "created_at": "2025-10-10T14:23:40.946737+00:00"
+    },
+    "b03a69c6-fa11-4775-923c-aaa6bd67030c": {
+      "id": "ba96c027-45b1-42bc-a73e-08f5e24bd8df",
+      "user_id": "demo-user-id",
+      "session_token": "b03a69c6-fa11-4775-923c-aaa6bd67030c",
+      "expires_at": "2025-10-17T14:24:50.377350+00:00",
+      "created_at": "2025-10-10T14:24:50.377357+00:00"
+    },
+    "15219516-96ba-48cf-bb72-243347cfaf74": {
+      "id": "14f565de-75d3-47b1-98af-d79699676491",
+      "user_id": "demo-user-id",
+      "session_token": "15219516-96ba-48cf-bb72-243347cfaf74",
+      "expires_at": "2025-10-17T14:25:58.012196+00:00",
+      "created_at": "2025-10-10T14:25:58.012203+00:00"
+    },
+    "7764050c-24ca-4016-9c42-e1149271415c": {
+      "id": "db93a7cb-c3aa-4bf4-adee-b7607fc81478",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "session_token": "7764050c-24ca-4016-9c42-e1149271415c",
+      "expires_at": "2025-11-11T13:17:15.870135+00:00",
+      "created_at": "2025-11-04T13:17:15.870139+00:00"
+    },
+    "b8d5530f-e334-42e2-b818-9d5b81f7d043": {
+      "id": "d1520112-0a74-4d8b-aa9f-9264261af7be",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "session_token": "b8d5530f-e334-42e2-b818-9d5b81f7d043",
+      "expires_at": "2025-11-11T13:18:53.982481+00:00",
+      "created_at": "2025-11-04T13:18:53.982487+00:00"
+    },
+    "7dc52bd5-4eb5-4bd9-a875-aa2a1a1a1b41": {
+      "id": "68b820c0-24e9-498f-9782-160c5bb29b88",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "session_token": "7dc52bd5-4eb5-4bd9-a875-aa2a1a1a1b41",
+      "expires_at": "2025-11-11T13:35:41.605782+00:00",
+      "created_at": "2025-11-04T13:35:41.605788+00:00"
+    },
+    "fdc56e2a-fe4d-4af1-9c44-e13cbb2e68d0": {
+      "id": "02b61df0-c58a-4c46-8a2e-078b162377c3",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "session_token": "fdc56e2a-fe4d-4af1-9c44-e13cbb2e68d0",
+      "expires_at": "2025-11-11T13:37:11.792627+00:00",
+      "created_at": "2025-11-04T13:37:11.792632+00:00"
+    },
+    "39f926f5-ffae-4e5c-bf27-a5b696e37f71": {
+      "id": "10c8543e-c023-44df-a7e7-f2f3760c6418",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "session_token": "39f926f5-ffae-4e5c-bf27-a5b696e37f71",
+      "expires_at": "2025-11-11T13:40:14.530624+00:00",
+      "created_at": "2025-11-04T13:40:14.530631+00:00"
+    }
+  },
+  "workflows": {
+    "sample-workflow-1": {
+      "id": "sample-workflow-1",
+      "user_id": "demo-user-id",
+      "name": "Expense Approval Workflow",
+      "nodes": [
+        {
+          "id": "1",
+          "type": "start",
+          "data": {
+            "label": "Start"
+          },
+          "position": {
+            "x": 100,
+            "y": 100
+          }
+        },
+        {
+          "id": "2",
+          "type": "approval",
+          "data": {
+            "label": "Manager Approval"
+          },
+          "position": {
+            "x": 300,
+            "y": 100
+          }
+        },
+        {
+          "id": "3",
+          "type": "end",
+          "data": {
+            "label": "End"
+          },
+          "position": {
+            "x": 500,
+            "y": 100
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1-2",
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "id": "e2-3",
+          "source": "2",
+          "target": "3"
+        }
+      ],
+      "created_at": "2025-10-10T07:02:18.588528+00:00",
+      "updated_at": "2025-10-10T07:02:18.588533+00:00"
+    },
+    "default-workflow-id": {
+      "id": "default-workflow-id",
+      "user_id": "demo-user-id",
+      "name": "Varsayılan Fatura İşleme",
+      "nodes": [
+        {
+          "id": "1",
+          "type": "input",
+          "data": {
+            "label": "⚡ Başla"
+          },
+          "position": {
+            "x": 250,
+            "y": 50
+          }
+        },
+        {
+          "id": "2",
+          "type": "default",
+          "data": {
+            "label": "📤 Fatura Yükle"
+          },
+          "position": {
+            "x": 250,
+            "y": 150
+          }
+        },
+        {
+          "id": "3",
+          "type": "default",
+          "data": {
+            "label": "🤖 AI İşleme"
+          },
+          "position": {
+            "x": 250,
+            "y": 250
+          }
+        },
+        {
+          "id": "4",
+          "type": "default",
+          "data": {
+            "label": "🏷️ Kategorile"
+          },
+          "position": {
+            "x": 250,
+            "y": 350
+          }
+        },
+        {
+          "id": "5",
+          "type": "default",
+          "data": {
+            "label": "💾 Oracle DB"
+          },
+          "position": {
+            "x": 250,
+            "y": 450
+          }
+        },
+        {
+          "id": "6",
+          "type": "output",
+          "data": {
+            "label": "🏁 Bitiş"
+          },
+          "position": {
+            "x": 250,
+            "y": 550
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1-2",
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "id": "e2-3",
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "id": "e3-4",
+          "source": "3",
+          "target": "4"
+        },
+        {
+          "id": "e4-5",
+          "source": "4",
+          "target": "5"
+        },
+        {
+          "id": "e5-6",
+          "source": "5",
+          "target": "6"
+        }
+      ],
+      "created_at": "2025-10-10T14:24:36.047019+00:00",
+      "updated_at": "2025-10-10T14:24:36.047020+00:00"
+    },
+    "f5f431b8-8f4f-422d-897b-2d7f8a86688b": {
+      "id": "f5f431b8-8f4f-422d-897b-2d7f8a86688b",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "name": "Varsayılan Fatura İşleme",
+      "nodes": [
+        {
+          "id": "start",
+          "type": "input",
+          "position": {
+            "x": 250,
+            "y": 50
+          },
+          "data": {
+            "label": "⚡ Başla"
+          }
+        },
+        {
+          "id": "upload",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 150
+          },
+          "data": {
+            "label": "📤 Fatura Yükle"
+          }
+        },
+        {
+          "id": "ai-process",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 250
+          },
+          "data": {
+            "label": "🤖 AI İşleme"
+          }
+        },
+        {
+          "id": "categorize",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 350
+          },
+          "data": {
+            "label": "🏷️ Kategorile"
+          }
+        },
+        {
+          "id": "save-db",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 450
+          },
+          "data": {
+            "label": "💾 Oracle DB"
+          }
+        },
+        {
+          "id": "end",
+          "type": "output",
+          "position": {
+            "x": 250,
+            "y": 550
+          },
+          "data": {
+            "label": "🏁 Bitiş"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "start",
+          "target": "upload",
+          "animated": true
+        },
+        {
+          "id": "e2",
+          "source": "upload",
+          "target": "ai-process",
+          "animated": true
+        },
+        {
+          "id": "e3",
+          "source": "ai-process",
+          "target": "categorize",
+          "animated": true
+        },
+        {
+          "id": "e4",
+          "source": "categorize",
+          "target": "save-db",
+          "animated": true
+        },
+        {
+          "id": "e5",
+          "source": "save-db",
+          "target": "end",
+          "animated": true
+        }
+      ],
+      "created_at": "2025-11-04T13:17:15.911668+00:00",
+      "updated_at": "2025-11-04T13:17:15.911669+00:00"
+    },
+    "26dd45e8-962b-463a-b710-2295beaf14f3": {
+      "id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "name": "Varsayılan Fatura İşleme",
+      "nodes": [
+        {
+          "id": "start",
+          "type": "input",
+          "position": {
+            "x": 250,
+            "y": 50
+          },
+          "data": {
+            "label": "⚡ Başla"
+          }
+        },
+        {
+          "id": "upload",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 150
+          },
+          "data": {
+            "label": "📤 Fatura Yükle"
+          }
+        },
+        {
+          "id": "ai-process",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 250
+          },
+          "data": {
+            "label": "🤖 AI İşleme"
+          }
+        },
+        {
+          "id": "categorize",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 350
+          },
+          "data": {
+            "label": "🏷️ Kategorile"
+          }
+        },
+        {
+          "id": "save-db",
+          "type": "default",
+          "position": {
+            "x": 250,
+            "y": 450
+          },
+          "data": {
+            "label": "💾 Oracle DB"
+          }
+        },
+        {
+          "id": "end",
+          "type": "output",
+          "position": {
+            "x": 250,
+            "y": 550
+          },
+          "data": {
+            "label": "🏁 Bitiş"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "start",
+          "target": "upload",
+          "animated": true
+        },
+        {
+          "id": "e2",
+          "source": "upload",
+          "target": "ai-process",
+          "animated": true
+        },
+        {
+          "id": "e3",
+          "source": "ai-process",
+          "target": "categorize",
+          "animated": true
+        },
+        {
+          "id": "e4",
+          "source": "categorize",
+          "target": "save-db",
+          "animated": true
+        },
+        {
+          "id": "e5",
+          "source": "save-db",
+          "target": "end",
+          "animated": true
+        }
+      ],
+      "created_at": "2025-11-04T13:37:11.876665+00:00",
+      "updated_at": "2025-11-04T13:37:11.876666+00:00"
+    }
+  },
+  "expenses": {
+    "sample-expense-1": {
+      "id": "sample-expense-1",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "sample_invoice.pdf",
+      "vendor": "Acme Corp",
+      "invoice_no": "INV-2024-001",
+      "date": "2024-01-15",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "Office Supplies",
+          "qty": 2,
+          "unit_price": 150.0,
+          "vat_rate": 18,
+          "category": "Office"
+        },
+        {
+          "desc": "Software License",
+          "qty": 1,
+          "unit_price": 500.0,
+          "vat_rate": 18,
+          "category": "IT"
+        }
+      ],
+      "totals": {
+        "net": 800.0,
+        "vat": 144.0,
+        "gross": 944.0
+      },
+      "status": "pending",
+      "oracle_expense_id": null,
+      "created_at": "2025-10-10T07:02:18.588536+00:00",
+      "processed_at": "2025-10-10T07:02:18.588536+00:00",
+      "sap_transferred": false
+    },
+    "sample-expense-2": {
+      "id": "sample-expense-2",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "meal_receipt.jpg",
+      "vendor": "Restaurant XYZ",
+      "invoice_no": "RCP-2024-045",
+      "date": "2024-01-20",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "Business Lunch",
+          "qty": 3,
+          "unit_price": 85.0,
+          "vat_rate": 10,
+          "category": "Meal"
+        }
+      ],
+      "totals": {
+        "net": 255.0,
+        "vat": 25.5,
+        "gross": 280.5
+      },
+      "status": "approved",
+      "oracle_expense_id": null,
+      "created_at": "2025-10-10T07:02:18.588538+00:00",
+      "processed_at": "2025-10-10T07:02:18.588538+00:00"
+    },
+    "72809d12-dc68-4d06-9262-563b4520ae92": {
+      "p_id": "72809d12-dc68-4d06-9262-563b4520ae92",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "test2.jpg",
+      "vendor": "Uğur Gıda Ağaç Aks. İnş. San. Tic. Ltd. Şti.",
+      "invoice_no": "0018",
+      "date": "2023-11-10",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "Ernet Lavabo Açıcı",
+          "qty": 1,
+          "unit_price": 24.95,
+          "vat_rate": 20,
+          "category": "Diğer"
+        },
+        {
+          "desc": "Mehmet Efendi Türk Kahvesi",
+          "qty": 1,
+          "unit_price": 36.95,
+          "vat_rate": 1,
+          "category": "Yemek"
+        }
+      ],
+      "totals": {
+        "net": 61.900000000000006,
+        "vat": 5.359500000000001,
+        "gross": 67.2595
+      },
+      "p_status": "pending",
+      "created_at": "2025-10-10T07:36:35.863372+00:00",
+      "processed_at": "2025-10-10T07:36:35.863372+00:00"
+    },
+    "490fbb92-8699-48dd-ab0c-b04ff740cba6": {
+      "p_id": "490fbb92-8699-48dd-ab0c-b04ff740cba6",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "test2.jpg",
+      "vendor": "Ugur Gida Agac Aks. Ins. San. Tic. Ltd. Sti",
+      "invoice_no": "0018",
+      "date": "2023-11-10",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "ERNET LAVABO ACICI G",
+          "qty": 1,
+          "unit_price": 24.95,
+          "vat_rate": 20,
+          "category": "Diğer"
+        },
+        {
+          "desc": "MEHMETEFENDI TURK KA",
+          "qty": 1,
+          "unit_price": 36.95,
+          "vat_rate": 1,
+          "category": "Yemek"
+        }
+      ],
+      "totals": {
+        "net": 61.900000000000006,
+        "vat": 5.359500000000001,
+        "gross": 67.2595
+      },
+      "p_status": "pending",
+      "created_at": "2025-10-10T07:37:38.988744+00:00",
+      "processed_at": "2025-10-10T07:37:38.988744+00:00"
+    },
+    "bd69cb81-ea96-4a48-b0e5-1cff0c53eb24": {
+      "p_id": "bd69cb81-ea96-4a48-b0e5-1cff0c53eb24",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "test2.jpg",
+      "vendor": "Örnek Hipermarketleri",
+      "invoice_no": "0018",
+      "date": "2023-11-10",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "ERNET LAVABO ACICI G",
+          "qty": 1,
+          "unit_price": 24.95,
+          "vat_rate": 20,
+          "category": "Diğer"
+        },
+        {
+          "desc": "MEHMETEFENDI TURK KA",
+          "qty": 1,
+          "unit_price": 36.95,
+          "vat_rate": 1,
+          "category": "Yemek"
+        }
+      ],
+      "totals": {
+        "net": 61.900000000000006,
+        "vat": 5.359500000000001,
+        "gross": 67.2595
+      },
+      "p_status": "pending",
+      "created_at": "2025-10-10T08:39:36.194076+00:00",
+      "processed_at": "2025-10-10T08:39:36.194076+00:00"
+    },
+    "50823bf4-f2a1-4307-bcd7-dcb71cabec8d": {
+      "p_id": "50823bf4-f2a1-4307-bcd7-dcb71cabec8d",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "test2.jpg",
+      "vendor": "Uğur Gıda Ağaç Aks. İnş. San. Tic. Ltd. Şti.",
+      "invoice_no": "0018",
+      "date": "2023-11-10",
+      "currency": "TRY",
+      "items": [
+        {
+          "desc": "ERNET LAVABO AÇICI G",
+          "qty": 1,
+          "unit_price": 24.95,
+          "vat_rate": 20,
+          "category": "Ofis"
+        },
+        {
+          "desc": "MEHMETEFENDI TURK KA",
+          "qty": 1,
+          "unit_price": 36.95,
+          "vat_rate": 1,
+          "category": "Yemek"
+        }
+      ],
+      "totals": {
+        "net": 61.900000000000006,
+        "vat": 5.359500000000001,
+        "gross": 67.2595
+      },
+      "p_status": "pending",
+      "created_at": "2025-10-10T08:42:21.652124+00:00",
+      "processed_at": "2025-10-10T08:42:21.652124+00:00"
+    },
+    "ee43c00e-bd5a-4b6d-92cb-45251e9a253d": {
+      "id": "ee43c00e-bd5a-4b6d-92cb-45251e9a253d",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "turkish_invoice.png",
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "pending",
+      "created_at": "2025-10-10T13:50:35.136352+00:00",
+      "processed_at": "2025-10-10T13:50:35.136352+00:00"
+    },
+    "29cb041a-47ce-4a82-bddb-f3b059d263bf": {
+      "id": "29cb041a-47ce-4a82-bddb-f3b059d263bf",
+      "user_id": "demo-user-id",
+      "workflow_id": "sample-workflow-1",
+      "filename": "test_invoice.png",
+      "vendor": "",
+      "invoice_no": "",
+      "date": "",
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "pending",
+      "created_at": "2025-10-10T13:51:54.303640+00:00",
+      "processed_at": "2025-10-10T13:51:54.303640+00:00"
+    },
+    "9ea7a74f-b341-406f-86a3-ea907e23ab31": {
+      "id": "9ea7a74f-b341-406f-86a3-ea907e23ab31",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "workflow_id": "f5f431b8-8f4f-422d-897b-2d7f8a86688b",
+      "filename": "test_invoice.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "completed",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:17:40.458645+00:00",
+      "processed_at": "2025-11-04T13:17:40.458645+00:00"
+    },
+    "b7e772a0-3f82-4fe0-afc4-6cfbf5624528": {
+      "id": "b7e772a0-3f82-4fe0-afc4-6cfbf5624528",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "workflow_id": "f5f431b8-8f4f-422d-897b-2d7f8a86688b",
+      "filename": "test_invoice.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "completed",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:19:20.228858+00:00",
+      "processed_at": "2025-11-04T13:19:20.228858+00:00"
+    },
+    "124e1e98-7e1e-405b-b1fe-8fbcb51f6585": {
+      "id": "124e1e98-7e1e-405b-b1fe-8fbcb51f6585",
+      "user_id": "25315af7-ace3-4251-8924-9e63885d2f75",
+      "workflow_id": "f5f431b8-8f4f-422d-897b-2d7f8a86688b",
+      "filename": "test_invoice.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:35:41.644721+00:00",
+      "processed_at": "2025-11-04T13:36:02.013365+00:00"
+    },
+    "e1f9de70-567d-4d3b-9da5-aa43bb720688": {
+      "id": "e1f9de70-567d-4d3b-9da5-aa43bb720688",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:37:11.877820+00:00",
+      "processed_at": "2025-11-04T13:37:36.023251+00:00"
+    },
+    "dc9e733b-176a-4e5e-aef7-7f576029e1ea": {
+      "id": "dc9e733b-176a-4e5e-aef7-7f576029e1ea",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice_0.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": "",
+      "invoice_no": "",
+      "date": "",
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:37:36.192681+00:00",
+      "processed_at": "2025-11-04T13:37:57.876018+00:00"
+    },
+    "2c99d83c-224b-4133-b19d-61c94280a979": {
+      "id": "2c99d83c-224b-4133-b19d-61c94280a979",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice_1.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:37:57.878500+00:00",
+      "processed_at": "2025-11-04T13:38:30.275623+00:00"
+    },
+    "45926c4b-23bd-4ee1-bc6c-07a8487b4bdb": {
+      "id": "45926c4b-23bd-4ee1-bc6c-07a8487b4bdb",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice_2.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": null,
+      "invoice_no": null,
+      "date": null,
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:38:30.278783+00:00",
+      "processed_at": "2025-11-04T13:38:54.218802+00:00"
+    },
+    "553d894d-d631-4db7-95f3-cd8ff566e6e6": {
+      "id": "553d894d-d631-4db7-95f3-cd8ff566e6e6",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": "🤖 AI İşliyor...",
+      "invoice_no": "İşleniyor...",
+      "date": "2025-11-04",
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:40:14.606110+00:00",
+      "processed_at": "2025-11-04T13:40:34.810750+00:00"
+    },
+    "57e3059a-351f-4ccb-af98-a12c4266053a": {
+      "id": "57e3059a-351f-4ccb-af98-a12c4266053a",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice_0.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": "🤖 AI İşliyor...",
+      "invoice_no": "İşleniyor...",
+      "date": "2025-11-04",
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:40:34.983820+00:00",
+      "processed_at": "2025-11-04T13:41:35.505720+00:00"
+    },
+    "4cf338f2-66ca-489f-a26a-f730f881c058": {
+      "id": "4cf338f2-66ca-489f-a26a-f730f881c058",
+      "user_id": "f669092a-c9e1-4ebb-9184-6faada7c847d",
+      "workflow_id": "26dd45e8-962b-463a-b710-2295beaf14f3",
+      "filename": "test_invoice_1.png",
+      "receipt_type": "kasa",
+      "ettn": null,
+      "vendor": "🤖 AI İşliyor...",
+      "invoice_no": "İşleniyor...",
+      "date": "2025-11-04",
+      "currency": "TRY",
+      "items": [],
+      "totals": {
+        "net": 0,
+        "vat": 0,
+        "gross": 0
+      },
+      "status": "processing",
+      "sap_transferred": false,
+      "matched_with_einvoice": false,
+      "oracle_expense_id": null,
+      "created_at": "2025-11-04T13:41:35.508757+00:00",
+      "processed_at": "2025-11-04T13:42:08.652237+00:00"
+    }
+  },
+  "approvals": {},
+  "chat_messages": {},
+  "expense_details": {
+    "eda7666a-8f0e-48c7-8476-3a9c88bcc390": {
+      "id": "eda7666a-8f0e-48c7-8476-3a9c88bcc390",
+      "expense_id": "ee43c00e-bd5a-4b6d-92cb-45251e9a253d",
+      "categories": [],
+      "gpt_analysis": "{\n  \"vendor\": null,\n  \"invoice_no\": null,\n  \"date\": null,\n  \"currency\": \"TRY\",\n  \"items\": []\n}",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T13:50:35.136352+00:00"
+    },
+    "4bc960cc-3918-408a-90d8-8d9bedd1d65d": {
+      "id": "4bc960cc-3918-408a-90d8-8d9bedd1d65d",
+      "expense_id": "29cb041a-47ce-4a82-bddb-f3b059d263bf",
+      "categories": [],
+      "gpt_analysis": "{\n  \"vendor\": \"\",\n  \"invoice_no\": \"\",\n  \"date\": \"\",\n  \"currency\": \"TRY\",\n  \"items\": []\n}",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T13:51:54.303640+00:00"
+    },
+    "6b234878-1625-4ebb-9f00-9825f7b83cab": {
+      "id": "6b234878-1625-4ebb-9f00-9825f7b83cab",
+      "expense_id": "sample-expense-1",
+      "categories": [
+        "IT",
+        "Office"
+      ],
+      "gpt_analysis": "Sample analysis for Acme Corp",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047801+00:00"
+    },
+    "c608f7c8-0bf4-41a8-9a82-cd3cbb7db076": {
+      "id": "c608f7c8-0bf4-41a8-9a82-cd3cbb7db076",
+      "expense_id": "sample-expense-2",
+      "categories": [
+        "Meal"
+      ],
+      "gpt_analysis": "Sample analysis for Restaurant XYZ",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047827+00:00"
+    },
+    "8524c87a-03fa-49d3-9deb-8b72c5f36286": {
+      "id": "8524c87a-03fa-49d3-9deb-8b72c5f36286",
+      "expense_id": "72809d12-dc68-4d06-9262-563b4520ae92",
+      "categories": [
+        "Yemek",
+        "Diğer"
+      ],
+      "gpt_analysis": "Sample analysis for Uğur Gıda Ağaç Aks. İnş. San. Tic. Ltd. Şti.",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047852+00:00"
+    },
+    "8e498c40-4b1d-42d4-b67a-47fb54abe065": {
+      "id": "8e498c40-4b1d-42d4-b67a-47fb54abe065",
+      "expense_id": "490fbb92-8699-48dd-ab0c-b04ff740cba6",
+      "categories": [
+        "Yemek",
+        "Diğer"
+      ],
+      "gpt_analysis": "Sample analysis for Ugur Gida Agac Aks. Ins. San. Tic. Ltd. Sti",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047887+00:00"
+    },
+    "c993509a-d75f-4d6a-8040-f41cb657c89b": {
+      "id": "c993509a-d75f-4d6a-8040-f41cb657c89b",
+      "expense_id": "bd69cb81-ea96-4a48-b0e5-1cff0c53eb24",
+      "categories": [
+        "Yemek",
+        "Diğer"
+      ],
+      "gpt_analysis": "Sample analysis for Örnek Hipermarketleri",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047908+00:00"
+    },
+    "e24bea7a-1506-48b0-8a6d-6071dd479d9f": {
+      "id": "e24bea7a-1506-48b0-8a6d-6071dd479d9f",
+      "expense_id": "50823bf4-f2a1-4307-bcd7-dcb71cabec8d",
+      "categories": [
+        "Yemek",
+        "Ofis"
+      ],
+      "gpt_analysis": "Sample analysis for Uğur Gıda Ağaç Aks. İnş. San. Tic. Ltd. Şti.",
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2025-10-10T14:24:36.047927+00:00"
+    },
+    "9ea7a74f-b341-406f-86a3-ea907e23ab31_details": {
+      "id": "9ea7a74f-b341-406f-86a3-ea907e23ab31_details",
+      "expense_id": "9ea7a74f-b341-406f-86a3-ea907e23ab31",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:17:40.458645+00:00"
+    },
+    "b7e772a0-3f82-4fe0-afc4-6cfbf5624528_details": {
+      "id": "b7e772a0-3f82-4fe0-afc4-6cfbf5624528_details",
+      "expense_id": "b7e772a0-3f82-4fe0-afc4-6cfbf5624528",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:19:20.228858+00:00"
+    },
+    "124e1e98-7e1e-405b-b1fe-8fbcb51f6585_details": {
+      "id": "124e1e98-7e1e-405b-b1fe-8fbcb51f6585_details",
+      "expense_id": "124e1e98-7e1e-405b-b1fe-8fbcb51f6585",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:36:02.013365+00:00"
+    },
+    "e1f9de70-567d-4d3b-9da5-aa43bb720688_details": {
+      "id": "e1f9de70-567d-4d3b-9da5-aa43bb720688_details",
+      "expense_id": "e1f9de70-567d-4d3b-9da5-aa43bb720688",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": null, \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:37:36.023251+00:00"
+    },
+    "dc9e733b-176a-4e5e-aef7-7f576029e1ea_details": {
+      "id": "dc9e733b-176a-4e5e-aef7-7f576029e1ea_details",
+      "expense_id": "dc9e733b-176a-4e5e-aef7-7f576029e1ea",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": \"\", \"invoice_no\": \"\", \"date\": \"\", \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:37:57.876018+00:00"
+    },
+    "2c99d83c-224b-4133-b19d-61c94280a979_details": {
+      "id": "2c99d83c-224b-4133-b19d-61c94280a979_details",
+      "expense_id": "2c99d83c-224b-4133-b19d-61c94280a979",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:38:30.275623+00:00"
+    },
+    "45926c4b-23bd-4ee1-bc6c-07a8487b4bdb_details": {
+      "id": "45926c4b-23bd-4ee1-bc6c-07a8487b4bdb_details",
+      "expense_id": "45926c4b-23bd-4ee1-bc6c-07a8487b4bdb",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": null, \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:38:54.218802+00:00"
+    },
+    "553d894d-d631-4db7-95f3-cd8ff566e6e6_details": {
+      "id": "553d894d-d631-4db7-95f3-cd8ff566e6e6_details",
+      "expense_id": "553d894d-d631-4db7-95f3-cd8ff566e6e6",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": \"kasa\", \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:40:34.810750+00:00"
+    },
+    "57e3059a-351f-4ccb-af98-a12c4266053a_details": {
+      "id": "57e3059a-351f-4ccb-af98-a12c4266053a_details",
+      "expense_id": "57e3059a-351f-4ccb-af98-a12c4266053a",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": null, \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:41:35.505720+00:00"
+    },
+    "4cf338f2-66ca-489f-a26a-f730f881c058_details": {
+      "id": "4cf338f2-66ca-489f-a26a-f730f881c058_details",
+      "expense_id": "4cf338f2-66ca-489f-a26a-f730f881c058",
+      "categories": [],
+      "gpt_analysis": "{\"receipt_type\": null, \"vendor\": null, \"invoice_no\": null, \"date\": null, \"currency\": \"TRY\", \"ettn\": null, \"items\": []}",
+      "image_base64": null,
+      "created_at": "2025-11-04T13:42:08.652237+00:00"
+    }
+  }
+}
